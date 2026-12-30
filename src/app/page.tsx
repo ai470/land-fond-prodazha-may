@@ -434,29 +434,29 @@ export default function Home() {
     const tariffs: { [key: string]: any } = {
       start: {
         id: "start",
-        widgetId: "1609026",
-        scriptId: "4a23c25c88911c4011ff1ea03b9d807045faf436",
+        widgetId: "1710204",
+        scriptId: "b7e70d8a4899c7b949d3dc60800c2003f639af17",
         title: "Тариф «Старт»",
         price: "59 990 ₽",
       },
       practice: {
         id: "practice",
-        widgetId: "1609027",
-        scriptId: "60cc6ad32208dedb2c6ae368ac14956c4da2f648",
+        widgetId: "1710210",
+        scriptId: "b295fc5d858a14851171eccfddf1a4363211b32f",
         title: "Тариф «Практика»",
         price: "89 990 ₽",
       },
       portfolio: {
         id: "portfolio",
-        widgetId: "1609028",
-        scriptId: "1df9737ee68214aec42e5ce52631bc3d37b6c62d",
+        widgetId: "1710211",
+        scriptId: "db287d2eb7bf5f8e33727dcf9f8ad38dc4df941e",
         title: "Тариф «Портфель»",
         price: "119 990 ₽",
       },
       capital: {
         id: "capital",
-        widgetId: "1609031",
-        scriptId: "fe4c481df796c329c9d190e90ec408b78e779cfe",
+        widgetId: "1710212",
+        scriptId: "ba77c9d09e0f7d2f92f7443359b25a91e30c098f",
         title: "Тариф «Капитал»",
         price: "149 990 ₽",
       },
@@ -1509,16 +1509,16 @@ export default function Home() {
             {shouldLoadWidgets && (
               <>
                 <div style={{ display: activeTariffPopup?.id === "start" ? "block" : "none", width: "100%" }}>
-                  <GetCourseWidget scriptId="4a23c25c88911c4011ff1ea03b9d807045faf436" widgetId="1609026" />
+                  <GetCourseWidget scriptId="b7e70d8a4899c7b949d3dc60800c2003f639af17" widgetId="1710204" />
                 </div>
                 <div style={{ display: activeTariffPopup?.id === "practice" ? "block" : "none", width: "100%" }}>
-                  <GetCourseWidget scriptId="60cc6ad32208dedb2c6ae368ac14956c4da2f648" widgetId="1609027" />
+                  <GetCourseWidget scriptId="b295fc5d858a14851171eccfddf1a4363211b32f" widgetId="1710210" />
                 </div>
                 <div style={{ display: activeTariffPopup?.id === "portfolio" ? "block" : "none", width: "100%" }}>
-                  <GetCourseWidget scriptId="1df9737ee68214aec42e5ce52631bc3d37b6c62d" widgetId="1609028" />
+                  <GetCourseWidget scriptId="db287d2eb7bf5f8e33727dcf9f8ad38dc4df941e" widgetId="1710211" />
                 </div>
                 <div style={{ display: activeTariffPopup?.id === "capital" ? "block" : "none", width: "100%" }}>
-                  <GetCourseWidget scriptId="fe4c481df796c329c9d190e90ec408b78e779cfe" widgetId="1609031" />
+                  <GetCourseWidget scriptId="ba77c9d09e0f7d2f92f7443359b25a91e30c098f" widgetId="1710212" />
                 </div>
               </>
             )}
