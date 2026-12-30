@@ -1459,7 +1459,7 @@ export default function Home() {
               <a href="https://monterium.ru/pl/fileservice/user/file/download/h/0299becb7a7fe4a85eea80dbcff2f411.pdf" target="_blank" rel="noopener">Согласие на получение рекламы</a>
               <a href="https://monterium.site/info" target="_blank" rel="noopener">Сведения об образовательной организации</a>
               <a href="https://fondovyi.monterium-edu.ru/kurs/oferta" target="_blank" rel="noopener">Оферта</a>
-              <a href="https://monterium.ru/pl/fileservice/user/file/download/h/a69c03368bbda7b408c2adfbce471c6c.pdf" target="_blank" rel="noopener">Правила акции</a>
+              <a href="/kurs/pravila-akcii-20261230.pdf" target="_blank" rel="noopener">Правила акции</a>
             </nav>
             <div className="footer-company">
               <p>АНО ДПО «ИНСТИТУТ СОВРЕМЕННЫХ ТЕХНОЛОГИЙ И ФИНАНСОВ "МОНТЕРИУМ"»</p>
